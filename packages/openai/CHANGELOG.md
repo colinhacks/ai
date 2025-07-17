@@ -1,5 +1,11 @@
 # @ai-sdk/openai
 
+## 2.0.0-beta.10
+
+### Patch Changes
+
+- 0fa7414: chore (provider/openai): standardize on itemId in provider metadata
+
 ## 2.0.0-beta.9
 
 ### Patch Changes
